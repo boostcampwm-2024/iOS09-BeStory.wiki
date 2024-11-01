@@ -22,5 +22,5 @@
 ## 규칙
 - [그라운드룰]()
 - [코드 컨벤션]()
-- [커밋 전략]()
+- [커밋 전략](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%EC%BB%A4%EB%B0%8B-%EC%A0%84%EB%9E%B5)
 - [브랜치 전략]()
