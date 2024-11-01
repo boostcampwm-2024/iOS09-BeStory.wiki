@@ -1,1 +1,108 @@
-# 안녕하세요
+# 차은우원빈현빈장원영의 개발 스토리
+
+## ✏️ 기획
+
+- [프로덕트 백로그](https://github.com/orgs/boostcampwm-2024/projects/147/views/2)
+- [테스크 백로그](https://github.com/orgs/boostcampwm-2024/projects/147/views/7)
+- [피그마](https://www.figma.com/design/a9qGLxRE8SI3N5blpW0Jr4/BeStory?node-id=5-2&node-type=canvas&t=Tp8N5eRA34x0FvS9-0)
+
+<br>
+
+## ✔️ 규칙
+
+- [그라운드 룰](https://www.notion.so/Ground-Rule-c209327317e744af8620c7b9cc154a9e?pvs=4)
+- [브랜치 전략]()
+- [커밋 컨벤션]()
+- [코드 컨벤션]()
+
+<br>
+
+<details>
+<summary> 
+<h2> 📌 1주차 회의록
+</h2>
+</summary>
+
+### 데일리 스크럼
+
+### 회의록
+
+### 회고
+
+- [1주차 회고](https://cut-leech-2de.notion.site/1-ee8a358d06eb4c76b28807f9c1f8aa18?pvs=4)
+
+</details>
+
+<details>
+<summary> 
+<h2> 📌 2주차 회의록
+</h2>
+</summary>
+
+### 데일리 스크럼
+
+### 회의록
+
+### 회고
+
+</details>
+
+<details>
+<summary> 
+<h2> 📌 3주차 회의록
+</h2>
+</summary>
+
+### 데일리 스크럼
+
+### 회의록
+
+### 회고
+
+</details>
+
+<details>
+<summary> 
+<h2> 📌 4주차 회의록
+</h2>
+</summary>
+
+### 데일리 스크럼
+
+### 회의록
+
+### 회고
+
+</details>
+
+<details>
+<summary> 
+<h2> 📌 5주차 회의록
+</h2>
+</summary>
+
+### 데일리 스크럼
+
+### 회의록
+
+### 회고
+
+</details>
+
+<details>
+<summary> 
+<h2> 📌 6주차 회의록
+</h2>
+</summary>
+
+### 데일리 스크럼
+
+### 회의록
+
+### 회고
+
+</details>
+
+<br>
+
+## 🔥 트러블슈팅
