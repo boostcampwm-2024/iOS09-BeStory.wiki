@@ -2,6 +2,10 @@
 
 ## 팀 - 차은우원빈현빈장원영
 ### 팀원 소개
+|[S042 엄지혜](https://github.com/LURKS02)|[S008 김건우](https://github.com/around-forest)|[S017 김윤회](https://github.com/051198Hz)|[S062 정석영](https://github.com/jungseokyoung-cloud)|
+|:---:|:---:|:---:|:---:|
+|<img src="https://github.com/user-attachments/assets/d76291dd-3cda-463d-b788-12ce7383b787" width=150>|<img src="https://github.com/user-attachments/assets/f4ccfd6b-311d-4feb-ac16-df1f4edf3e0a" width=150>|<img src="https://github.com/user-attachments/assets/b4a7a216-1078-4f93-a234-d76e654de0f1" width=150>|<img src="https://github.com/user-attachments/assets/eb7b20a2-3e40-445e-9ba6-73ac909eccad" width=150>|
+| iOS | iOS | iOS | iOS |
 
 ## 그라운드 룰
 
