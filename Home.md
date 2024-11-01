@@ -35,7 +35,7 @@
 ### ADR
 |제목|상태|
 |---|---|
-|Tuist 도입|`accept`|
+|[[ADR]Tuist 도입](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%5BADR%5D-Tuist-%EB%8F%84%EC%9E%85)|`superseded`|
 
 <br>
 
