@@ -1,4 +1,5 @@
 ## BeStory
+![제목을-입력해주세요_-001 (1)](https://github.com/user-attachments/assets/5d018e58-b30e-47f4-bf61-f885a56c6689)
 
 ## 팀 - 차은우원빈현빈장원영
 ### 팀원 소개
