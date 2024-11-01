@@ -13,7 +13,7 @@
 
 - [그라운드 룰](https://www.notion.so/Ground-Rule-c209327317e744af8620c7b9cc154a9e?pvs=4)
 - [브랜치 전략]()
-- [커밋 컨벤션](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%EC%BB%A4%EB%B0%8B-%EC%A0%84%EB%9E%B5)
+- [커밋 전략](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%EC%BB%A4%EB%B0%8B-%EC%A0%84%EB%9E%B5)
 - [코드 컨벤션]()
 
 <br>
