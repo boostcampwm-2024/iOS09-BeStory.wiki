@@ -11,7 +11,7 @@
 
 ## ✔️ 규칙
 
-- [그라운드 룰](https://www.notion.so/Ground-Rule-c209327317e744af8620c7b9cc154a9e?pvs=4)
+- [그라운드 룰](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%F0%9F%93%9A%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [코드 컨벤션]()
 - [커밋 전략](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%EC%BB%A4%EB%B0%8B-%EC%A0%84%EB%9E%B5)
 - [브랜치 전략](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
