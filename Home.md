@@ -6,8 +6,6 @@
 # 그라운드 룰
 
 # 발자취
-## Product Backlog
-
 ## ADR
 
 ## Study
