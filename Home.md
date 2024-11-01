@@ -47,3 +47,16 @@
 - [코드 컨벤션]()
 - [커밋 전략](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%EC%BB%A4%EB%B0%8B-%EC%A0%84%EB%9E%B5)
 - [브랜치 전략](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+
+<br>
+<br>
+
+## 기록 📅
+| | Day1 | Day2 | Day3 | Day4 | Day5 |
+| -- | -- | -- | -- | -- | -- |
+| 1주차 |   | 스크럼 | 스크럼 | 스크럼 | 팀회고 / 개인회고 |
+| 2주차 |   |   |   |   |   |
+| 3주차 |   |   |   |   |   |
+| 4주차 |   |   |   |   |   |
+| 5주차 |   |   |   |   |   |
+| 6주차 |   |   |   |   |   |
