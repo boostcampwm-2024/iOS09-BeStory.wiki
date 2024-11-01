@@ -1,4 +1,5 @@
-## BeStory
+# BeStory
+
 ![제목을-입력해주세요_-001 (1)](https://github.com/user-attachments/assets/5d018e58-b30e-47f4-bf61-f885a56c6689)
 
 <br>
@@ -25,7 +26,7 @@
 
 <br>
 
-## 발자취
+## :footprints: 발자취
 ### iOS
 `기술 문서`
 
@@ -42,7 +43,7 @@
 
 <br>
 
-## 규칙
+## :heavy_check_mark: 규칙
 - [그라운드 룰](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%F0%9F%93%9A%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [코드 컨벤션]()
 - [커밋 전략](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%EC%BB%A4%EB%B0%8B-%EC%A0%84%EB%9E%B5)
@@ -51,10 +52,10 @@
 <br>
 <br>
 
-## 기록 📅
+## 📅 기록
 | | Day1 | Day2 | Day3 | Day4 | Day5 |
 | -- | -- | -- | -- | -- | -- |
-| 1주차 |   | 스크럼 | 스크럼 | 스크럼 | 팀회고 / 개인회고 |
+| 1주차 | | | | | [팀회고](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%5B%ED%8C%80%ED%9A%8C%EA%B3%A0%5D-1%EC%A3%BC%EC%B0%A8) / 개인회고 |
 | 2주차 |   |   |   |   |   |
 | 3주차 |   |   |   |   |   |
 | 4주차 |   |   |   |   |   |
