@@ -1,6 +1,10 @@
 ## BeStory
 ![제목을-입력해주세요_-001 (1)](https://github.com/user-attachments/assets/5d018e58-b30e-47f4-bf61-f885a56c6689)
 
+> BeStory에서는 친구들과 촬영한 각자의 동영상을 모아 하나의 이야기를 엮어갈 수 있습니다. <br>
+> 각자의 시선으로 담아낸 소중한 영상을 모아 우리들만의 특별한 동영상을 만들 수 있어요. <br>
+> 동영상을 올리고, 동시에 편집하고, 하나의 결과물을 만들어보세요!
+
 ## 팀 - 차은우원빈현빈장원영
 ### 팀원 소개
 |[S042 엄지혜](https://github.com/LURKS02)|[S008 김건우](https://github.com/around-forest)|[S017 김윤회](https://github.com/051198Hz)|[S062 정석영](https://github.com/jungseokyoung-cloud)|
