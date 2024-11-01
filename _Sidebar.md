@@ -1,4 +1,5 @@
-# 차은우원빈현빈장원영의 개발 스토리
+# 차은우원빈현빈장원영의 
+# 개발 스토리
 
 ## ✏️ 기획
 
@@ -29,8 +30,7 @@
 
 ### 회고
 
-- [1주차 회고](https://cut-leech-2de.notion.site/1-ee8a358d06eb4c76b28807f9c1f8aa18?pvs=4)
-
+- [1주차 회고](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%5B%ED%8C%80%ED%9A%8C%EA%B3%A0%5D-1%EC%A3%BC%EC%B0%A8)
 </details>
 
 <details>
