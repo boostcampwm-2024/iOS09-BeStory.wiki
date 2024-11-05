@@ -1,5 +1,5 @@
 ### 상태 
-- 승락됨(accepted)
+- 수락됨(accepted)
 
 ### 제안 및 배경 
 Clean Architecture를 사용한다. 
