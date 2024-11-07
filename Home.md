@@ -57,7 +57,7 @@
 | | Day1 | Day2 | Day3 | Day4 | Day5 |
 | -- | -- | -- | -- | -- | -- |
 | 1주차 | | | | | [팀회고](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%5B%ED%8C%80%ED%9A%8C%EA%B3%A0%5D-1%EC%A3%BC%EC%B0%A8) / 개인회고 |
-| 2주차 | [스크럼](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11.04-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)| [스크럼](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11.05-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  |   |   |   |
+| 2주차 | [스크럼](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11.04-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)| [스크럼](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11.05-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [스크럼](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11.06-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  |   |   |
 | 3주차 |   |   |   |   |   |
 | 4주차 |   |   |   |   |   |
 | 5주차 |   |   |   |   |   |
