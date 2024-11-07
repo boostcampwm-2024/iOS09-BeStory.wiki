@@ -41,9 +41,14 @@
 
 ### 데일리 스크럼
 - [11/04 데일리 스크럼](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11-04-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11/05 데일리 스크럼](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11.05-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11/06 데일리 스크럼](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11.06-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11/07 데일리 스크럼](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11.07-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ### 회의록
 - [11/04 회의록](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11.04-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [11/06 회의록](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11.06-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [11/07 회의록](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11.07-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### 회고
 
