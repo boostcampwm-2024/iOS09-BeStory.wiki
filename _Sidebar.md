@@ -93,7 +93,7 @@
 ### 회의록
 - [11/18 팀 현황 및 목표 설정](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11-18-%ED%8C%80-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0-%EB%B0%8F-%EB%AA%A9%ED%91%9C-%EC%84%A4%EC%A0%95)
 ### 회고
-
+- [4주차 회고]([https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/4주차-팀회고](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0))
 </details>
 
 <details>
