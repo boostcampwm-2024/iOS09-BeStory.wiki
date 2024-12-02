@@ -87,6 +87,8 @@
 
 - [11/18 데일리 스크럼](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11-18-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11/19 데일리 스크럼](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11-19-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11/20 데일리 스크럼](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11-20-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11/21 데일리 스크럼](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11-21-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ### 회의록
 - [11/18 팀 현황 및 목표 설정](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11-18-%ED%8C%80-%ED%98%84%ED%99%A9-%EA%B3%B5%EC%9C%A0-%EB%B0%8F-%EB%AA%A9%ED%91%9C-%EC%84%A4%EC%A0%95)
