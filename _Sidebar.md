@@ -73,6 +73,7 @@
 - [11/13 회의록](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/2024.11.13)
 
 ### 회고
+- [3주차 회고(오프라인)](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 </details>
 
