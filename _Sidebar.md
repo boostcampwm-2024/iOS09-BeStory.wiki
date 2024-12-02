@@ -113,6 +113,7 @@
 - [11/25 팀 현황 및 목표 설정](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/11-25-%ED%8C%80-%ED%98%84%ED%99%A9-%EB%B0%8F-%EB%AA%A9%ED%91%9C-%EC%84%A4%EC%A0%95)
 
 ### 회고
+- [5주차 회고](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 </details>
 
