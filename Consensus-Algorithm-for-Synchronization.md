@@ -1,6 +1,6 @@
 ### **Consensus Algorithm**
 
-[[합의 알고리즘(Consensus Algorithm)](https://velog.io/@thyoondev/%ED%95%A9%EC%9D%98-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98Consensus-Algorithm)](https://velog.io/@thyoondev/%ED%95%A9%EC%9D%98-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98Consensus-Algorithm)
+[[합의 알고리즘(Consensus Algorithm)]](https://velog.io/@thyoondev/%ED%95%A9%EC%9D%98-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98Consensus-Algorithm)
 
 ### 간단한 합의 알고리즘 로직
 
