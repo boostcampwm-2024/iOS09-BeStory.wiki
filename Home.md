@@ -31,6 +31,7 @@
 |제목|발표자|
 |---|---|
 |[[기술공유] MultiPeerConnectivity](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-MultiPeerConnectivity)|정석영|
+|[[학습공유] AVFoundation](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/AVFoundation)||
 
 <br>
 
