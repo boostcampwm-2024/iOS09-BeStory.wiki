@@ -130,6 +130,8 @@
 
 ### 회의록
 
+- [12/03 회의록](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/2024.12.03)
+
 ### 회고
 
 </details>
