@@ -144,7 +144,7 @@ ex) 문자열 내 문자의 순서 == 타임라인 내 동영상의 순서
 
 <aside>
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/91c2e3ae-a08d-4acb-b6a9-d2f87b19afb0/ab3f4921-daf8-453a-b6d8-07bcd70415e7/image.png)
+!https://prod-files-secure.s3.us-west-2.amazonaws.com/91c2e3ae-a08d-4acb-b6a9-d2f87b19afb0/ab3f4921-daf8-453a-b6d8-07bcd70415e7/image.png
 
 </aside>
 
