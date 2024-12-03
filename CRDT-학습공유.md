@@ -226,7 +226,7 @@ https://blog.stackademic.com/understanding-crdts-and-lww-with-swift-a-deep-dive-
 
 https://fireheal.tistory.com/118
 
-[[https://junghan92.medium.com/번역-crdt에-대한-인터랙티브-입문-818403128cca](https://junghan92.medium.com/%EB%B2%88%EC%97%AD-crdt%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%B8%ED%84%B0%EB%9E%99%ED%8B%B0%EB%B8%8C-%EC%9E%85%EB%AC%B8-818403128cca)](https://junghan92.medium.com/%EB%B2%88%EC%97%AD-crdt%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%B8%ED%84%B0%EB%9E%99%ED%8B%B0%EB%B8%8C-%EC%9E%85%EB%AC%B8-818403128cca)
+https://junghan92.medium.com/%EB%B2%88%EC%97%AD-crdt%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%B8%ED%84%B0%EB%9E%99%ED%8B%B0%EB%B8%8C-%EC%9E%85%EB%AC%B8-818403128cca
 
 https://jsonjoy.com/specs/json-crdt/model-document/crdt-algorithms
 
@@ -367,7 +367,7 @@ https://jsonjoy.com/specs/json-crdt/model-document/crdt-algorithms
 - 이때, A의 클록 값은 B 보다 작다.
 - 아래 링크 참고
 
-[[Lamport's logical clock - GeeksforGeeks](https://www.geeksforgeeks.org/lamports-logical-clock/)](https://www.geeksforgeeks.org/lamports-logical-clock/)
+[[Lamport's logical clock - GeeksforGeeks]](https://www.geeksforgeeks.org/lamports-logical-clock/)
 
 ### **구현 규칙에 따른 결과 예시**
 
