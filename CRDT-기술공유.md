@@ -2,7 +2,7 @@
 
 ---
 
-[[CRDT.tech](https://crdt.tech/resources)](https://crdt.tech/resources)
+[[CRDT.tech]](https://crdt.tech/resources)
 
 간단히 말하자면, 둘은 변경사항을 처리하고 적용하는 기반이 다르다.
 
