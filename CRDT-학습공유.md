@@ -265,7 +265,7 @@ https://jsonjoy.com/specs/json-crdt/model-document/crdt-algorithms
 - 간단한 구조로 순서를 유지.
 - 삭제된 요소를 Tombstone으로 추적해 일관성을 유지.
 
-[[GitHub - pfrazee/crdt_notes at 68c5fe81ade109446a9f4c24e03290ec5493031f](https://github.com/pfrazee/crdt_notes/tree/68c5fe81ade109446a9f4c24e03290ec5493031f#portfolio-of-basic-crdts)](https://github.com/pfrazee/crdt_notes/tree/68c5fe81ade109446a9f4c24e03290ec5493031f#portfolio-of-basic-crdts)
+[[GitHub - pfrazee/crdt_notes at 68c5fe81ade109446a9f4c24e03290ec5493031f]](https://github.com/pfrazee/crdt_notes/tree/68c5fe81ade109446a9f4c24e03290ec5493031f#portfolio-of-basic-crdts)
 
 ## **RGA List**
 
