@@ -43,6 +43,9 @@
 <br>
 
 ### 트러블 슈팅
+|제목|
+|---|
+|[[트러블 슈팅] MultiPeerConnectivity unConnected Delay(Bounjour-Service)](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/%5B%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0%5D-MultiPeerConnectivy%EC%9D%98-unConnected-Delay-%E2%80%90-Bonjour-Service)|
 
 <br>
 
