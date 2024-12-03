@@ -34,6 +34,7 @@
 |[[학습공유] AVFoundation](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/AVFoundation)||
 |[[학습공유] CRDT](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/CRDT-%ED%95%99%EC%8A%B5%EA%B3%B5%EC%9C%A0)||
 |[[기술공유] CRDT](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/CRDT-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)|김윤회|
+|[[학습공유] Git](https://github.com/boostcampwm-2024/iOS09-BeStory/wiki/Git-%ED%95%99%EC%8A%B5%EA%B3%B5%EC%9C%A0)||
 
 <br>
 
