@@ -132,7 +132,7 @@ ex) 문자열 내 문자의 순서 == 타임라인 내 동영상의 순서
 
 삭제 충돌을 해결하기 위한 레코드
 
-[[참고1](https://en.wikipedia.org/wiki/Tombstone_(data_store))](https://en.wikipedia.org/wiki/Tombstone_(data_store)) [[참고2](https://lars.hupel.info/topics/crdt/05-tombstones/)](https://lars.hupel.info/topics/crdt/05-tombstones/)
+[[참고1]](https://en.wikipedia.org/wiki/Tombstone_(data_store)) [[참고2]](https://lars.hupel.info/topics/crdt/05-tombstones/)
 
 ## 논리 시계
 
